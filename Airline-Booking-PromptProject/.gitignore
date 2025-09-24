@@ -1,0 +1,45 @@
+# Java / Maven / Spring Boot
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+**/logs/
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.old
+*.orig
+*.rej
+.DS_Store
+Thumbs.db
+
+# IDEs
+/.idea/
+*.iml
+*.ipr
+*.iws
+*.class
+*.project
+*.classpath
+/.settings/
+/.vscode/
+
+# OS
+ehthumbs.db
+Icon?
+
+# Test reports
+/surefire-reports/
+
+# Sensitive files
+application-local.properties
+application-dev.properties
+
+# Node/npm (caso use)
+node_modules/
+
+# draw.io backups
+*.drawio.bak
+
+# Outros
+__MACOSX/
